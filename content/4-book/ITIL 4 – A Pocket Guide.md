@@ -1,5 +1,5 @@
 ---
-modified: 2026-11-09
+modified: 2026-11-24
 type: book
 title: "ITIL 4 – A Pocket Guide"
 media: "kindle"
